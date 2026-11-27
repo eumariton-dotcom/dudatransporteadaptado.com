@@ -1,0 +1,131 @@
+/* Duda Transporte Adaptado — generated from tokens.json */
+:root, [data-theme="light"] {
+  --azul-700: #1f4e9e; /* Azul da marca. Símbolo, fundos de post, botões primários. Texto branco sobre ele (7,9:1). */
+  --azul-900: #0f2b5b; /* Azul-noite. Nome 'Duda' no logo colorido, títulos, fundos escuros de story e vídeo. Branco e sol-500 leem sobre ele. */
+  --azul-100: #e7eefa; /* Tinta clara do azul. Fundo de seções e cartões suaves; azul-700 e azul-900 leem sobre ela. */
+  --sol-500: #f5a524; /* Acento quente (o 'sol' de Floripa). Botão de chamada (WhatsApp/agendar), cubo da roda no logo, destaques pequenos. Texto sempre azul-900 sobre ele (6,8:1), nunca branco. */
+  --sol-100: #fff2d9; /* Tinta clara do sol. Fundo de avisos e selos de destaque; azul-900 sobre ela. */
+  --branco: #ffffff; /* Branco puro. Texto e logo sobre azul-700 e azul-900. */
+  --surface: #ffffff; /* Fundo da página do site. */
+  --surface-alt: #f4f7fc; /* Faixas alternadas, cartões e rodapé do site. */
+  --ink: var(--azul-900); /* Texto principal sobre surface e surface-alt (12,9:1+ nos dois temas). */
+  --ink-muted: #4a5878; /* Texto de apoio e legendas sobre surface e surface-alt (6,6:1+ nos dois temas). */
+  --line: #d6deea; /* Divisórias decorativas apenas; nunca como única borda de um campo ou botão. */
+  --primary: var(--azul-700); /* Cor de ação no site: botão primário, links. Texto/ícone sobre surface (7,9:1 claro; 7,9:1 escuro). */
+  --on-primary: #ffffff; /* Texto sobre primary. */
+  --accent: var(--sol-500); /* Fundo do botão de chamada principal (falar no WhatsApp, agendar). Um por tela. */
+  --on-accent: var(--azul-900); /* Texto e ícone sobre accent. */
+  --focus: var(--azul-700); /* Anel de foco de 3px, sólido, com 2px de folga. 7,4:1+ sobre surface e surface-alt nos dois temas. */
+  --success: #1b7a47; /* Confirmação (agendamento recebido). Sempre com palavra ou ícone junto. */
+  --danger: #b3261e; /* Erro em formulário. Sempre com palavra ou ícone junto. */
+  --shadow-1: 0 2px 8px rgba(15, 43, 91, 0.10); /* Cartões no site. */
+  --shadow-2: 0 12px 32px rgba(15, 43, 91, 0.18); /* Botão flutuante de WhatsApp no site. */
+}
+[data-theme="dark"] {
+  --surface: #0b1a33;
+  --surface-alt: #13284d;
+  --ink: #f2f5fb;
+  --ink-muted: #a9b6cf;
+  --line: #2a3e63;
+  --primary: #8db0ee;
+  --on-primary: #0b1a33;
+  --accent: var(--sol-500);
+  --on-accent: var(--azul-900);
+  --focus: #ffc85c;
+  --success: #6fd39c;
+  --danger: #ff8a80;
+}
+:root {
+  --space-1: 4px; /* Folga entre ícone e texto. */
+  --space-2: 8px; /* Espaço entre selos; folga interna mínima. */
+  --space-3: 12px; /* Padding vertical de botão. */
+  --space-4: 16px; /* Margem lateral no celular; padding de selo. */
+  --space-6: 24px; /* Padding de cartão; espaço entre título e texto. */
+  --space-8: 32px; /* Padding horizontal de botão grande; margem de segurança em vídeo (em 1080p use 64px). */
+  --space-12: 48px; /* Espaço entre blocos de um post; margem de post 1080 (×2). */
+  --space-16: 64px; /* Espaço entre seções do site. */
+  --radius-sm: 8px; /* Campos de formulário, miniaturas. */
+  --radius-md: 16px; /* Cartões, fotos, faixas de legenda de vídeo. */
+  --radius-lg: 32px; /* Blocos grandes em posts e stories. */
+  --radius-pill: 999px; /* Botões e selos: sempre pílula, ecoando a roda. */
+  --font-sans: Figtree, "Segoe UI", system-ui, sans-serif;
+  --text-display-xl: 800 64px/64px var(--font-sans); /* Manchete de post, story e cartela de vídeo. Uma por peça. */
+  --text-display: 800 44px/48px var(--font-sans); /* Título do topo do site. */
+  --text-h1: 700 32px/38px var(--font-sans); /* Título de seção do site. */
+  --text-h2: 700 24px/30px var(--font-sans); /* Subtítulo, título de cartão. */
+  --text-eyebrow: 700 14px/20px var(--font-sans); /* Rótulo em caixa alta acima de títulos. Só em caixa alta, máximo 4 palavras. */
+  --text-body-lg: 400 20px/30px var(--font-sans); /* Texto de abertura no site e texto de post. Corpo maior porque parte do público tem baixa visão. */
+  --text-body: 400 18px/28px var(--font-sans); /* Corpo de texto padrão do site. Nunca menor que 16px. */
+  --text-label: 700 16px/20px var(--font-sans); /* Botões e selos. */
+  --text-caption: 500 14px/20px var(--font-sans); /* Legendas e notas. Menor tamanho permitido. */
+}
+.display-xl {
+  font-family: var(--font-sans);
+  font-size: 64px;
+  line-height: 64px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.display {
+  font-family: var(--font-sans);
+  font-size: 44px;
+  line-height: 48px;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+}
+.h1 {
+  font-family: var(--font-sans);
+  font-size: 32px;
+  line-height: 38px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.h2 {
+  font-family: var(--font-sans);
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+.body-lg {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  line-height: 30px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.label {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.caption {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+@font-face {
+  font-family: "Figtree";
+  src: url("fonts/Figtree-latin-wght.woff2") format("woff2");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}

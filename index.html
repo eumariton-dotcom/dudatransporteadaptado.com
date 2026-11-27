@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--
+  DUDA TRANSPORTE ADAPTADO — site de uma página (v2, a partir do layout do Claude Design, 27/11/2026)
+  Dados vindos do Perfil do Google: telefone, nota 5,0 (63), 7+ anos, 24 horas, Instagram.
+  Ainda [CONFIRMAR] com o Duda: formas de pagamento (FAQ), cidades (Balneário Camboriú?), detalhes do carro.
+-->
+<title>Duda Transporte Adaptado · Transporte para cadeirantes em Florianópolis</title>
+<meta name="description" content="Transporte adaptado para cadeirantes em Florianópolis e região. Carro com rampa, busca em casa, valor fechado antes. Nota 5,0 no Google com 63 avaliações. Peça o valor pelo WhatsApp.">
+<link rel="canonical" href="https://dudatransporteadaptado.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Duda Transporte Adaptado · Transporte para cadeirantes em Florianópolis">
+<meta property="og:description" content="Para você ou para quem você cuida. Busco em casa, levo até a porta da clínica e trago de volta. Carro com rampa. Nota 5,0 no Google.">
+<meta property="og:image" content="https://dudatransporteadaptado.com/assets/img/og-duda.jpg">
+<meta property="og:url" content="https://dudatransporteadaptado.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1f4e9e">
+<link rel="icon" href="assets/logos/duda-simbolo-cor.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/logos/duda-icon-180.png">
+<link rel="preload" href="assets/fonts/Figtree-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/tokens.css">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:#fff;color:var(--ink);font-family:var(--font-sans);font-size:18px;line-height:28px;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul,ol,figure,blockquote{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:var(--primary)}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:var(--radius-sm)}
+h1,h2,h3{text-wrap:balance}p,li,blockquote,summary span{text-wrap:pretty}
+.skip{position:absolute;left:16px;top:-100px;background:var(--azul-900);color:#fff;padding:12px 24px;border-radius:999px;font-weight:700;z-index:100}.skip:focus{top:16px}
+
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 16px}
+section{padding:40px 0}
+.alt{background:var(--surface-alt)}
+.eyebrow{font-size:14px;line-height:20px;font-weight:700;letter-spacing:.12em;color:var(--primary);text-transform:uppercase}
+.h2{font-size:28px;line-height:34px;font-weight:800;letter-spacing:-.01em}
+.lead{color:var(--ink-muted)}
+.stack{display:flex;flex-direction:column;gap:8px}
+.ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.stars{width:92px;height:18px;fill:var(--sol-500);flex:none}
+
+/* botões */
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:14px 24px;border-radius:999px;font-size:18px;line-height:22px;font-weight:700;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-zap{background:var(--accent);color:var(--on-accent);min-height:60px;font-size:19px;line-height:24px;font-weight:800;box-shadow:var(--shadow-1)}
+.btn-zap:hover{color:var(--on-accent);box-shadow:var(--shadow-2)}
+.btn-azul{background:var(--primary);color:#fff}.btn-azul:hover{color:#fff}
+.btn-linha{border:2px solid var(--primary);color:var(--primary);min-height:48px;padding:12px 20px;font-size:16px;line-height:20px;background:#fff}
+.btn-linha:hover{color:var(--azul-900)}
+.nota-cta{text-align:center;font-size:16px;line-height:22px;font-weight:500;color:var(--ink-muted)}
+
+/* topo */
+.topo{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:20}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+.topo img{height:40px;width:auto}
+.topo nav{display:none}
+.topo .tel{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border:2px solid var(--primary);border-radius:999px;font-size:16px;line-height:20px;font-weight:700;color:var(--primary);text-decoration:none}
+.topo .tel .num{display:none}
+
+/* hero */
+.hero{padding:24px 0 32px}
+.hero .wrap{display:flex;flex-direction:column;gap:16px}
+.prova{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;min-height:44px;font-size:16px;line-height:20px;font-weight:700;color:var(--azul-900);text-decoration:none}
+.hero h1{font-size:34px;line-height:38px;font-weight:800;letter-spacing:-.015em}
+.hero .lead{font-size:19px;line-height:28px}
+.hero .texto{display:flex;flex-direction:column;gap:16px}
+.hero .cta{display:flex;flex-direction:column;gap:8px;margin-top:4px}
+.foto{position:relative;margin-top:8px}
+.foto img{width:100%;aspect-ratio:5/4;object-fit:cover;object-position:50% 62%;border-radius:16px}
+.foto .tag{position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;padding:8px 16px;font-size:14px;line-height:20px;font-weight:700;color:var(--azul-900);box-shadow:var(--shadow-1)}
+.numeros{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.numeros div{background:var(--azul-100);border-radius:16px;padding:12px 6px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:2px}
+.numeros b{font-size:30px;line-height:34px;font-weight:800}
+.numeros span{font-size:14px;line-height:18px;font-weight:500;color:var(--ink-muted);white-space:nowrap}
+
+/* como funciona */
+.passos{display:flex;flex-direction:column;gap:12px}
+.passos li{display:flex;gap:16px;background:#fff;border-radius:16px;padding:20px 16px;box-shadow:var(--shadow-1)}
+.passos .n{flex:none;width:40px;height:40px;border-radius:999px;background:var(--primary);color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800}
+.passos h3{font-size:20px;line-height:26px;font-weight:700}
+.passos p{font-size:17px;line-height:26px;color:var(--ink-muted)}
+.exemplo{background:var(--sol-100);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:4px}
+.exemplo b{font-size:14px;line-height:20px}
+.exemplo p{font-size:17px;line-height:26px}
+
+/* carro */
+.carro .wrap{display:flex;flex-direction:column;gap:20px}
+.carro .texto{display:flex;flex-direction:column;gap:20px}
+.carro .foto-carro{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 70%;border-radius:16px}
+.cabe{border:2px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.cabe h3{font-size:22px;line-height:28px;font-weight:800}
+.cabe .linha{display:flex;align-items:center;gap:12px}
+.planta{position:relative;flex:none;width:168px}
+.planta img{border-radius:8px}
+.planta i{position:absolute;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:999px;background:var(--primary);color:#fff;border:2px solid #fff;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:800;font-style:normal}
+.cabe .lista{display:flex;flex-direction:column;gap:12px;min-width:0}
+.cabe ol{display:flex;flex-direction:column;gap:12px;font-size:16px;line-height:22px}
+.checks{display:flex;flex-direction:column;gap:14px}
+.checks li{display:flex;gap:12px}
+.checks svg{stroke:var(--primary);stroke-width:2.5;margin-top:2px}
+
+/* destinos */
+.destinos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;font-size:16px;line-height:22px;font-weight:700}
+.destinos li{background:#fff;border-radius:16px;padding:14px 12px;box-shadow:var(--shadow-1)}
+.area{background:var(--primary);color:#fff;border-radius:16px;padding:20px 16px;display:flex;flex-direction:column;gap:12px}
+.area h3{font-size:20px;line-height:26px;font-weight:700}
+.area .cidades{display:flex;flex-wrap:wrap;gap:8px;font-size:16px;line-height:20px;font-weight:700;color:var(--azul-900)}
+.area .cidades span{background:#fff;border-radius:999px;padding:8px 14px}
+.area .cidades .mais{background:none;border:2px solid #fff;color:#fff;padding:6px 14px}
+.area p{font-size:16px;line-height:24px}
+
+/* avaliações */
+.aval{padding-left:0;padding-right:0}
+.aval .wrap{display:flex;flex-direction:column;gap:20px}
+.trilho{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 16px 12px;scrollbar-width:none;margin:0 -16px}
+.trilho::-webkit-scrollbar{display:none}
+.depo{flex:none;width:82%;max-width:320px;scroll-snap-align:center;background:var(--surface-alt);border-radius:16px;padding:20px 16px;display:flex;flex-direction:column;gap:12px}
+.depo blockquote{font-size:17px;line-height:26px}
+.depo figcaption{margin-top:auto;display:flex;flex-direction:column}
+.depo figcaption b{font-size:16px;line-height:22px}
+.depo figcaption span{font-size:14px;line-height:20px;font-weight:500;color:var(--ink-muted)}
+
+/* quem dirige */
+.quem .wrap{display:grid;grid-template-columns:88px minmax(0,1fr);column-gap:16px;row-gap:16px;align-items:center}
+.quem .texto{display:contents}
+.quem .eyebrow{grid-column:1/-1}
+.quem picture{grid-column:1;grid-row:2}
+.quem .h2{grid-column:2;grid-row:2}
+.quem p.lead{grid-column:1/-1}
+.quem img{width:88px;height:88px;border-radius:999px;object-fit:cover}
+
+/* perguntas */
+.perguntas .wrap{display:flex;flex-direction:column;gap:16px}
+.faq{display:flex;flex-direction:column;gap:8px}
+.faq details{border:2px solid var(--line);border-radius:16px;background:#fff}
+.faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding:14px 16px;font-size:18px;line-height:24px;font-weight:700;border-radius:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary svg{stroke:var(--primary);stroke-width:2.5;width:22px;height:22px;transition:transform .2s}
+.faq details[open] summary svg{transform:rotate(180deg)}
+.faq details p{padding:0 16px 16px;font-size:17px;line-height:26px;color:var(--ink-muted)}
+
+/* final */
+.final{position:relative;overflow:hidden;background:var(--azul-900);color:#fff;padding:48px 0 40px}
+.final .anel{position:absolute;right:-90px;top:-90px;width:220px;height:220px;border:30px solid rgba(255,255,255,.2);border-radius:999px;pointer-events:none}
+.final .wrap{position:relative;display:flex;flex-direction:column;gap:20px}
+.final .logo{height:44px;width:auto;align-self:flex-start}
+.final .grid,.final .chamada{display:flex;flex-direction:column;gap:20px}
+.final .cta{display:flex;flex-direction:column;gap:8px}
+.final h2{font-size:32px;line-height:38px;font-weight:800;letter-spacing:-.01em}
+.final .ligar{display:flex;align-items:center;justify-content:center;min-height:48px;font-size:18px;line-height:24px;font-weight:700;color:#fff}
+.final .info{border-top:1px solid #2a3e63;padding-top:20px;display:flex;flex-direction:column;gap:8px;font-size:16px;line-height:24px}
+.final .info a{color:#fff;font-weight:700;display:inline-flex;align-items:center;min-height:44px}
+.final .copy{font-size:14px;line-height:20px;color:#a9b6cf}
+.final .rodape{display:none}
+
+/* barra fixa no celular */
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:8px;padding:10px 16px;background:#fff;border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(15,43,91,.10)}
+.barra .lig{flex:none;width:52px;height:52px;display:flex;align-items:center;justify-content:center;border:2px solid var(--primary);border-radius:999px;color:var(--primary)}
+.barra .btn{flex:1;min-height:52px;padding:12px 16px;font-size:17px;line-height:22px;box-shadow:none}
+body{padding-bottom:76px}
+
+/* ===== desktop ===== */
+@media (min-width:760px){
+  body{padding-bottom:0}
+  .wrap{padding:0 40px}
+  section{padding:64px 0}
+  .h2{font-size:36px;line-height:42px}
+  .barra{display:none}
+  .topo .wrap{padding-top:16px;padding-bottom:16px;gap:16px 32px}
+  .topo img{height:48px}
+  .topo nav{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:16px;line-height:20px;font-weight:700}
+  .topo nav a{color:var(--azul-900);text-decoration:none;padding:12px 0}
+  .topo nav a:hover{color:var(--primary)}
+  .topo .tel{min-height:48px;padding:12px 22px}
+  .topo .tel .num{display:inline}.topo .tel .txt{display:none}
+
+  .hero{padding:56px 0 64px}
+  .hero .wrap{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:48px}
+  .hero .texto{display:flex;flex-direction:column;gap:20px}
+  .hero h1{font-size:50px;line-height:54px}
+  .hero .lead{font-size:20px;line-height:30px;max-width:520px}
+  .hero .cta{flex-direction:row;align-items:center;flex-wrap:wrap;gap:12px 20px}
+  .hero .cta .btn{padding:16px 32px}
+  .nota-cta{text-align:left}
+  .foto{margin:0}
+  .foto img{aspect-ratio:1/1;object-position:50% 50%;border-radius:32px}
+  .foto .tag{left:16px;bottom:16px;padding:10px 18px;font-size:16px}
+  .numeros{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+  .numeros div{align-items:flex-start;text-align:left;padding:12px 20px}
+  .numeros b{font-size:24px;line-height:28px}
+  .numeros span{font-size:14px;line-height:20px;white-space:normal}
+
+  .passos{flex-direction:row;flex-wrap:wrap;gap:24px}
+  .passos li{flex:1 1 280px;flex-direction:column;gap:12px;padding:24px}
+  .passos .n{width:44px;height:44px;font-size:22px}
+  .passos h3{font-size:22px;line-height:28px}
+  .passos p{font-size:18px;line-height:28px}
+  .exemplo{flex-direction:row;align-items:center;flex-wrap:wrap;gap:20px 24px;padding:20px 24px}
+  .exemplo p{flex:1 1 420px;font-size:18px;line-height:28px}
+  .exemplo .btn{padding:14px 28px}
+
+  .carro .wrap{gap:40px}
+  .carro .duo{display:flex;flex-wrap:wrap;align-items:center;gap:48px}
+  .carro .foto-carro{flex:1 1 380px;min-width:0;max-width:480px;aspect-ratio:1/1;object-position:50% 50%;border-radius:32px}
+  .carro .texto{flex:1 1 460px;min-width:0;display:flex;flex-direction:column;gap:20px}
+  .cabe{display:grid;grid-template-columns:240px minmax(0,1fr);column-gap:56px;row-gap:20px;align-items:center;border-radius:32px;padding:32px 40px}
+  .cabe .linha{display:contents}
+  .cabe h3{grid-column:2;grid-row:1}
+  .planta{grid-column:1;grid-row:1/3}
+  .cabe .lista{grid-column:2;grid-row:2}
+  .planta{width:240px}
+  .planta i{width:36px;height:36px;font-size:18px}
+  .cabe h3{font-size:30px;line-height:36px}
+  .cabe ol{font-size:19px;line-height:28px}
+  .cabe .lista{flex:1 1 380px;display:flex;flex-direction:column;gap:20px}
+  .checks li span{font-size:18px;line-height:28px}
+
+  .destinos{grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;font-size:18px;line-height:24px}
+  .destinos li{padding:20px}
+  .area{flex-direction:row;flex-wrap:wrap;align-items:center;gap:16px 24px;padding:24px 32px}
+  .area h3{font-size:22px;line-height:28px}
+
+  .aval .wrap{gap:32px}
+  .trilho{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;overflow:visible;padding:0;margin:0}
+  .depo{width:auto;max-width:none;padding:24px}
+  .btn-linha.auto{align-self:flex-start}
+
+  .quem .wrap{grid-template-columns:160px minmax(0,1fr);column-gap:48px;row-gap:12px}
+  .quem picture{grid-row:1/5}
+  .quem .eyebrow,.quem .h2,.quem p.lead{grid-column:2}
+  .quem .h2{grid-row:auto}
+  .quem img{width:160px;height:160px}
+  .quem p.lead{max-width:760px}
+
+  .perguntas .wrap{flex-direction:row;flex-wrap:wrap;align-items:flex-start;gap:32px 64px}
+  .perguntas .intro{flex:1 1 300px;min-width:0}
+  .faq{flex:2 1 520px;min-width:0}
+  .faq summary{min-height:60px;padding:16px 20px;font-size:19px;line-height:26px}
+  .faq details p{padding:0 20px 20px;font-size:18px;line-height:28px}
+
+  .final{padding:72px 0 40px}
+  .final .anel{right:-140px;top:-140px;width:380px;height:380px;border-width:48px}
+  .final .wrap{gap:48px}
+  .final .logo{display:none}
+  .final .grid{flex-direction:row;flex-wrap:wrap;align-items:center;gap:40px 64px}
+  .final .chamada{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:20px}
+  .final h2{font-size:44px;line-height:48px;letter-spacing:-.015em}
+  .final .chamada p{max-width:560px}
+  .final .cta{flex-direction:row;flex-wrap:wrap;align-items:center;gap:12px 24px}
+  .final .cta .btn{padding:16px 32px}
+  .final .ligar{padding:12px 0}
+  .final .info{border:0;padding:24px;background:#13284d;border-radius:16px;flex:1 1 320px;min-width:0;gap:12px;font-size:17px;line-height:26px}
+  .final .info a{min-height:0}
+  .final .rodape{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;border-top:1px solid #2a3e63;padding-top:24px}
+  .final .rodape img{height:40px;width:auto}
+  .final .copy-m{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#inicio">Pular para o conteúdo</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-zap" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-stars" viewBox="0 0 120 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/><polygon points="36 2 39.09 8.26 46 9.27 41 14.14 42.18 21.02 36 17.77 29.82 21.02 31 14.14 26 9.27 32.91 8.26"/><polygon points="60 2 63.09 8.26 70 9.27 65 14.14 66.18 21.02 60 17.77 53.82 21.02 55 14.14 50 9.27 56.91 8.26"/><polygon points="84 2 87.09 8.26 94 9.27 89 14.14 90.18 21.02 84 17.77 77.82 21.02 79 14.14 74 9.27 80.91 8.26"/><polygon points="108 2 111.09 8.26 118 9.27 113 14.14 114.18 21.02 108 17.77 101.82 21.02 103 14.14 98 9.27 104.91 8.26"/></symbol>
+</svg>
+
+<header class="topo">
+  <div class="wrap">
+    <a href="#inicio" aria-label="Duda Transporte Adaptado, início"><img src="assets/logos/duda-horizontal-cor.svg" alt="Duda Transporte Adaptado" width="131" height="48"></a>
+    <nav aria-label="Seções">
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#carro">O carro</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#perguntas">Perguntas</a>
+    </nav>
+    <a class="tel" href="tel:+5548996187060"><svg class="ic" style="width:18px;height:18px" aria-hidden="true"><use href="#i-tel"/></svg><span class="txt">Ligar</span><span class="num">(48) 99618-7060</span></a>
+  </div>
+</header>
+
+<main id="inicio">
+
+<section class="hero" aria-labelledby="titulo">
+  <div class="wrap">
+    <div class="texto">
+      <a class="prova" href="#avaliacoes"><svg class="stars" aria-hidden="true"><use href="#i-stars"/></svg><span>5,0 no Google · 63 avaliações</span></a>
+      <h1 id="titulo">Transporte adaptado para cadeirantes em Florianópolis.</h1>
+      <p class="lead">Para você ou para quem você cuida. Busco em casa, levo até a porta da clínica e trago de volta. Carro com rampa, preparado para viajar com total segurança.</p>
+      <div class="cta">
+        <a class="btn btn-zap" href="https://wa.me/5548996187060?text=Oi%20Duda%2C%20preciso%20de%20transporte%20adaptado.%0ADia%3A%20%0AHor%C3%A1rio%3A%20%0ASaio%20de%3A%20%0AVou%20para%3A%20" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-zap"/></svg>Pedir valor pelo WhatsApp</a>
+        <p class="nota-cta">Respondo com o valor fechado.<br>Sem compromisso.</p>
+      </div>
+      <div class="numeros numeros-desk" aria-label="Resumo">
+        <div><b>7+</b><span>anos de<br>experiência</span></div>
+        <div><b>5+</b><span>cidades<br>atendidas</span></div>
+        <div><b>3</b><span>pessoas, com<br>o cadeirante</span></div>
+      </div>
+    </div>
+    <div class="foto">
+      <picture>
+        <source srcset="assets/img/duda-carro-rampa.webp" type="image/webp">
+        <img src="assets/img/duda-carro-rampa.jpg" width="1199" height="1312" alt="Duda ao lado da Spin com a rampa traseira aberta e duas cadeiras de rodas, na orla de Florianópolis" fetchpriority="high">
+      </picture>
+      <div class="tag">Osmário · Motorista e dono</div>
+    </div>
+  </div>
+</section>
+
+<section id="como-funciona" class="alt" aria-labelledby="t-como">
+  <div class="wrap" style="display:flex;flex-direction:column;gap:20px">
+    <div class="stack">
+      <p class="eyebrow">Como funciona</p>
+      <h2 id="t-como" class="h2">Três passos e está combinado</h2>
+    </div>
+    <ol class="passos">
+      <li><div class="n" aria-hidden="true">1</div><div class="stack" style="gap:4px"><h3>Você me chama no WhatsApp</h3><p>Me diz de onde sai, para onde vai, o dia e o horário.</p></div></li>
+      <li><div class="n" aria-hidden="true">2</div><div class="stack" style="gap:4px"><h3>Eu confirmo valor e horário</h3><p>Valor fechado, por escrito. Sem taxa escondida e sem surpresa no fim.</p></div></li>
+      <li><div class="n" aria-hidden="true">3</div><div class="stack" style="gap:4px"><h3>No dia, eu busco em casa</h3><p>Chego antes do horário, ajudo no embarque e levo até a porta. Na volta, é só me avisar.</p></div></li>
+    </ol>
+    <div class="exemplo">
+      <p><b>Pode mandar assim:</b> “Oi Duda, preciso levar minha mãe do Estreito até o Hospital Celso Ramos, terça às 14h.”</p>
+      <a class="btn btn-azul" href="https://wa.me/5548996187060?text=Oi%20Duda%2C%20preciso%20de%20transporte%20adaptado.%0ADia%3A%20%0AHor%C3%A1rio%3A%20%0ASaio%20de%3A%20%0AVou%20para%3A%20" target="_blank" rel="noopener"><svg class="ic" style="width:22px;height:22px" aria-hidden="true"><use href="#i-zap"/></svg>Mandar minha mensagem</a>
+    </div>
+  </div>
+</section>
+
+<section id="carro" class="carro" aria-labelledby="t-carro">
+  <div class="wrap">
+    <div class="duo">
+      <picture>
+        <source srcset="assets/img/spin-rampa-por-do-sol.webp" type="image/webp">
+        <img class="foto-carro" src="assets/img/spin-rampa-por-do-sol.jpg" width="1086" height="1448" alt="Spin branca com a porta traseira aberta e a rampa descida até o chão" loading="lazy">
+      </picture>
+      <div class="texto">
+        <div class="stack">
+          <p class="eyebrow">O carro</p>
+          <h2 id="t-carro" class="h2">Entra no carro sem sair da cadeira</h2>
+          <p class="lead">Ninguém carrega no colo, ninguém passa para o banco. A rampa desce até o chão e a pessoa sobe sentada na própria cadeira.</p>
+        </div>
+        <ul class="checks checks-desk">
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Rampa traseira até o chão.</strong> Embarque suave, sem degrau.</span></li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Cadeira travada no piso.</strong> Fixação em quatro pontos e cinto de segurança para o passageiro.</span></li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Lugar para 2 acompanhantes.</strong> Um ao lado da cadeira e outro na frente.</span></li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Cadeira de rodas reserva.</strong> Se faltar cadeira, levo uma minha.</span></li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Limpo e revisado.</strong> Higienizado entre uma viagem e outra.</span></li>
+        </ul>
+      </div>
+    </div>
+    <!-- [CONFIRMAR] lotação: cadeirante + 2 acompanhantes -->
+    <div class="cabe">
+      <h3>Cabe o cadeirante e mais 2 acompanhantes</h3>
+      <div class="linha">
+        <div class="planta">
+          <picture>
+            <source srcset="assets/img/spin-vista-de-cima.webp" type="image/webp">
+            <img src="assets/img/spin-vista-de-cima.jpg" width="730" height="1100" alt="Spin vista de cima: cadeira de rodas travada atrás, um banco ao lado dela e o banco do passageiro na frente" loading="lazy">
+          </picture>
+          <i aria-hidden="true" style="left:60%;top:71%">1</i>
+          <i aria-hidden="true" style="left:28%;top:62%">2</i>
+          <i aria-hidden="true" style="left:69%;top:37%">3</i>
+        </div>
+        <div class="lista">
+          <ol>
+            <li><strong>1. Cadeirante,</strong> na própria cadeira, travada no piso.</li>
+            <li><strong>2. Acompanhante</strong> no banco ao lado.</li>
+            <li><strong>3. Acompanhante</strong> no banco da frente.</li>
+            <li style="color:var(--ink-muted)">No volante, eu.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" aria-labelledby="t-onde">
+  <div class="wrap" style="display:flex;flex-direction:column;gap:20px">
+    <div class="stack">
+      <p class="eyebrow">Para onde levo</p>
+      <h2 id="t-onde" class="h2">Saúde e também o resto da vida</h2>
+    </div>
+    <ul class="destinos">
+      <li>Consultas médicas</li><li>Exames</li><li>Fisioterapia</li><li>Terapias</li><li>Hemodiálise</li>
+      <li>Alta hospitalar</li><li>Perícia do INSS</li><li>Aeroporto</li><li>Praia</li><li>Passeios</li>
+    </ul>
+    <!-- [CONFIRMAR] cidades, principalmente Balneário Camboriú -->
+    <div class="area">
+      <h3>Atendo Florianópolis e região</h3>
+      <div class="cidades">
+        <span>Florianópolis</span><span>São José</span><span>Palhoça</span><span>Biguaçu</span><span>Balneário Camboriú</span><span class="mais">+ Regiões próximas</span>
+      </div>
+      <p>Outra cidade? Me pergunta no WhatsApp.</p>
+    </div>
+  </div>
+</section>
+
+<section id="avaliacoes" class="aval" aria-labelledby="t-aval">
+  <div class="wrap">
+    <div class="stack">
+      <p class="eyebrow">Quem já foi comigo</p>
+      <h2 id="t-aval" class="h2">63 famílias avaliaram no Google. Todas deram 5 estrelas.</h2>
+      <p class="lead">Quase sempre quem escreve é uma filha, um sobrinho ou uma cuidadora.</p>
+    </div>
+    <div class="trilho">
+      <figure class="depo"><svg class="stars" role="img" aria-label="5 de 5 estrelas"><use href="#i-stars"/></svg><blockquote>“Estava precisando de um carro adaptado para levar meu pai para fazer um exame. Sempre gentil desde o primeiro contato. Meu pai ficou bem feliz com o atendimento.”</blockquote><figcaption><b>Isabel Ventura Muller</b><span>Levou o pai a um exame · Google</span></figcaption></figure>
+      <figure class="depo"><svg class="stars" role="img" aria-label="5 de 5 estrelas"><use href="#i-stars"/></svg><blockquote>“O Duda é um ser humano incrível! Temos utilizado os serviços para minha sogra e não temos como descrever todo o carinho e ética com que ele realiza seu ofício.”</blockquote><figcaption><b>Ana Lucia Lemos</b><span>Transporte da sogra · Google</span></figcaption></figure>
+      <figure class="depo"><svg class="stars" role="img" aria-label="5 de 5 estrelas"><use href="#i-stars"/></svg><blockquote>“Fiquei surpresa! Carro limpo. Seguro. Sem contar com carinho, atenção, educação e dedicação.”</blockquote><figcaption><b>Isabella Carvalho</b><span>Avaliação no Google</span></figcaption></figure>
+      <figure class="depo"><svg class="stars" role="img" aria-label="5 de 5 estrelas"><use href="#i-stars"/></svg><blockquote>“Sempre que preciso de um transporte para meu tio utilizo o transporte do Duda. Muito bom e pontual.”</blockquote><figcaption><b>Sarah Caus</b><span>Transporte do tio · Google</span></figcaption></figure>
+      <figure class="depo"><svg class="stars" role="img" aria-label="5 de 5 estrelas"><use href="#i-stars"/></svg><blockquote>“Indico de olhos fechados! Um profissional excelente, que transporta seus pacientes com segurança e muito cuidado.”</blockquote><figcaption><b>Bruna Mori</b><span>Avaliação no Google</span></figcaption></figure>
+      <figure class="depo"><svg class="stars" role="img" aria-label="5 de 5 estrelas"><use href="#i-stars"/></svg><blockquote>“Atendimento de excelência e com total segurança, em especial à pessoa idosa.”</blockquote><figcaption><b>Bella Vita Senior</b><span>Residencial para idosos · Google</span></figcaption></figure>
+    </div>
+    <a class="btn btn-linha auto" href="https://www.google.com/search?q=Duda+Transporte+Adaptado+Florian%C3%B3polis" target="_blank" rel="noopener">Ver as 63 avaliações no Google</a>
+  </div>
+</section>
+
+<section class="alt quem" aria-labelledby="t-quem">
+  <div class="wrap">
+    <picture>
+      <source srcset="assets/img/duda-retrato.webp" type="image/webp">
+      <img src="assets/img/duda-retrato.jpg" width="600" height="600" alt="Duda em frente ao carro" loading="lazy">
+    </picture>
+    <div class="texto">
+      <p class="eyebrow">Quem dirige</p>
+      <h2 id="t-quem" class="h2">Prazer, eu sou o Duda</h2>
+      <p class="lead">Meu nome é Osmário, mas todo mundo me chama de Duda. Faço transporte adaptado há mais de 7 anos, e esse carro é meu.</p>
+      <p class="lead">Não tem central nem aplicativo. Quem responde no WhatsApp, combina o horário e dirige é a mesma pessoa. Você sabe com quem está falando do começo ao fim.</p>
+    </div>
+  </div>
+</section>
+
+<section id="perguntas" class="perguntas" aria-labelledby="t-faq">
+  <div class="wrap">
+    <div class="stack intro">
+      <p class="eyebrow">Perguntas frequentes</p>
+      <h2 id="t-faq" class="h2">O que me perguntam antes de agendar</h2>
+      <p class="lead">Não achou a sua? <a href="https://wa.me/5548996187060" target="_blank" rel="noopener" style="font-weight:700">Me pergunta no WhatsApp.</a></p>
+    </div>
+    <div class="faq">
+      <details><summary><span>Quanto custa?</span><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Depende do trajeto e do tempo de espera. Me manda de onde sai e para onde vai que eu respondo com o valor fechado, por escrito, antes de você confirmar.</p></details>
+      <details><summary><span>Com quanto tempo preciso agendar?</span><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Quanto antes, melhor, para garantir o horário. Para amanhã cedo, me chama hoje.</p></details>
+      <details><summary><span>Precisa sair da cadeira para entrar no carro?</span><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Não. A rampa desce até o chão, a pessoa sobe sentada na própria cadeira, que fica travada no piso.</p></details>
+      <details><summary><span>Cadeira motorizada cabe?</span><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Depende do modelo. Me manda o modelo ou as medidas no WhatsApp que eu confirmo antes.</p></details>
+      <details><summary><span>Pode ir acompanhante?</span><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Pode, até 2 pessoas. Uma viaja ao lado da cadeira e a outra no banco da frente.</p></details>
+      <details><summary><span>Você espera durante a consulta?</span><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Se precisar, espero a consulta terminar e trago de volta. A gente combina isso junto com o valor.</p></details>
+      <!-- [CONFIRMAR] formas de pagamento: o layout original deixou "[FORMAS DE PAGAMENTO]" em aberto -->
+      <details><summary><span>Como posso pagar?</span><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></summary><p>A gente combina junto com o valor, antes da viagem. Me pergunta no WhatsApp qual forma é melhor para você.</p></details>
+      <details><summary><span>Atende fim de semana, feriado e madrugada?</span><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Atendo todos os dias, 24 horas, sempre com agendamento.</p></details>
+      <details><summary><span>Leva quem não usa cadeira de rodas?</span><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Levo. Quem usa andador ou muleta também vai comigo, com a mesma ajuda no embarque.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final" aria-labelledby="t-fim">
+  <div class="anel" aria-hidden="true"></div>
+  <div class="wrap">
+    <img class="logo" src="assets/logos/duda-horizontal-branco.svg" alt="Duda Transporte Adaptado">
+    <div class="grid">
+      <div class="chamada">
+        <h2 id="t-fim">Eu levo com calma, com segurança e no horário.</h2>
+        <p>Me chama com o dia, o horário e o endereço. Eu respondo com o valor e a gente combina tudo por lá. Para amanhã cedo, me chama hoje.</p>
+        <div class="cta">
+          <a class="btn btn-zap" href="https://wa.me/5548996187060?text=Oi%20Duda%2C%20preciso%20de%20transporte%20adaptado.%0ADia%3A%20%0AHor%C3%A1rio%3A%20%0ASaio%20de%3A%20%0AVou%20para%3A%20" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-zap"/></svg>Chamar o Duda no WhatsApp</a>
+          <a class="ligar" href="tel:+5548996187060">ou ligue: (48) 99618-7060</a>
+        </div>
+      </div>
+      <div class="info">
+        <div><strong>Atendimento:</strong> todos os dias, 24 horas, com agendamento.</div>
+        <div><strong>Onde atendo:</strong> Florianópolis, São José, Palhoça, Biguaçu, Balneário Camboriú e regiões próximas.</div>
+        <div><a href="https://www.instagram.com/transporteadaptadoduda/" target="_blank" rel="noopener">Instagram: @transporteadaptadoduda</a></div>
+        <div class="copy copy-m">© <span class="ano">2026</span> Duda Transporte Adaptado · Florianópolis, SC</div>
+      </div>
+    </div>
+    <div class="rodape">
+      <img src="assets/logos/duda-horizontal-branco.svg" alt="Duda Transporte Adaptado">
+      <span class="copy">© <span class="ano">2026</span> Duda Transporte Adaptado · Florianópolis, SC</span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div class="barra">
+  <a class="lig" href="tel:+5548996187060" aria-label="Ligar para o Duda"><svg class="ic" style="width:22px;height:22px" aria-hidden="true"><use href="#i-tel"/></svg></a>
+  <a class="btn btn-zap" href="https://wa.me/5548996187060?text=Oi%20Duda%2C%20preciso%20de%20transporte%20adaptado.%0ADia%3A%20%0AHor%C3%A1rio%3A%20%0ASaio%20de%3A%20%0AVou%20para%3A%20" target="_blank" rel="noopener"><svg class="ic" style="width:22px;height:22px" aria-hidden="true"><use href="#i-zap"/></svg>Agendar pelo WhatsApp</a>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://dudatransporteadaptado.com/#negocio",
+  "name": "Duda Transporte Adaptado",
+  "description": "Transporte adaptado para cadeirantes e pessoas com mobilidade reduzida em Florianópolis e região. Carro com rampa, busca em casa, valor fechado antes.",
+  "url": "https://dudatransporteadaptado.com/",
+  "telephone": "+5548996187060",
+  "image": "https://dudatransporteadaptado.com/assets/img/og-duda.jpg",
+  "logo": "https://dudatransporteadaptado.com/assets/logos/duda-avatar-1080.png",
+  "foundingDate": "2017",
+  "areaServed": [
+    {"@type": "City", "name": "Florianópolis"},
+    {"@type": "City", "name": "São José"},
+    {"@type": "City", "name": "Palhoça"},
+    {"@type": "City", "name": "Biguaçu"},
+    {"@type": "City", "name": "Balneário Camboriú"}
+  ],
+  "address": {"@type": "PostalAddress", "addressLocality": "Florianópolis", "addressRegion": "SC", "addressCountry": "BR"},
+  "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "00:00", "closes": "23:59"}],
+  "sameAs": ["https://www.instagram.com/transporteadaptadoduda/", "https://www.facebook.com/transporteadaptadoduda"]
+}
+</script>
+<script>document.querySelectorAll('.ano').forEach(function(e){e.textContent=new Date().getFullYear()});</script>
+</body>
+</html>
